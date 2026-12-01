@@ -1,0 +1,66 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "answer_id",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "回答ID",
+      "descriptionEn": "Answer ID",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "回答ID/Answer ID",
+        "title": "Answer Id"
+      }
+    },
+    {
+      "name": "order_by",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "排序",
+      "descriptionEn": "Sort",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "排序/Sort",
+        "default": "score",
+        "title": "Order By"
+      }
+    },
+    {
+      "name": "limit",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "每页评论数量",
+      "descriptionEn": "Number of comments per page",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "每页评论数量/Number of comments per page",
+        "default": "20",
+        "title": "Limit"
+      }
+    },
+    {
+      "name": "offset",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "偏移量",
+      "descriptionEn": "Offset",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "偏移量/Offset",
+        "default": "",
+        "title": "Offset"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}

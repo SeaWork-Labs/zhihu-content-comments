@@ -1,0 +1,6 @@
+{
+  "key": "zhihu.content.comments",
+  "slug": "zhihu-content-comments",
+  "name": "知乎回答评论采集",
+  "version": "1.0.1"
+}
